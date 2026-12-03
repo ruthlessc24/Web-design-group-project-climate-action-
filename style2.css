@@ -1,0 +1,28 @@
+/* style.css */
+body{
+	color:red;
+	font-family:Arial, same-serif;
+	margin: 0;
+}
+/* header style */
+.header{
+	background-color: #99C6E6;
+	padding: 20px;
+	text-align: center;
+}
+.container{
+	/* container css affects main content and sidebar*/
+	display: flex;
+	gap: 20px;
+	padding: 20px;
+}
+.main-content{
+	flex: 2; /*take 2/3 share of space*/
+	background-color: #EEE;
+	padding: 20px;
+}
+.sidebar{
+	flex: 1;
+	background-color: #DDD;
+	padding: 20px;
+}
