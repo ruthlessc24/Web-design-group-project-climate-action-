@@ -1,5 +1,6 @@
 /* style.css */
 /*Tiernan css*/
+/*navbar*/
 ul {
   list-style-type: none;
   margin: 0;
@@ -37,6 +38,7 @@ ul.nav-item li a:hover:not(.active) {
 	left: 0%;
 }
 @media only screen and (max-width: 300px) {
+/*Title to center*/
 }
 .antaritcaTitle{
 	text-align: center;
@@ -67,6 +69,7 @@ ul.nav-item li a:hover:not(.active) {
 .animals{
 	flex: 2;
 }
+/*making it so images and text are side by side*/
 .para3{
 	display: flex;
 	gap: 30px;
@@ -79,6 +82,7 @@ ul.nav-item li a:hover:not(.active) {
 .ice2{
 	flex: 1;
 }
+/*changing font and size for paragraphs*/
 .ice{
 	font-family:Arial, Helvetica, sans-serif;
 	font-size: 20px;
@@ -92,6 +96,7 @@ ul.nav-item li a:hover:not(.active) {
 .p1{
 	font-family: Arial, Helvetica, sans-serif;
 	font-size: 20px;
+/*changing font size*/
 }
 .AntaritcaHeading{
 	font-size: 32px;
