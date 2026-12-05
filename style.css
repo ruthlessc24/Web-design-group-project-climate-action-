@@ -1,0 +1,315 @@
+/*	Paul's Webpage CSS *//*index.html*/
+
+.sofadi-one-regular {
+  font-family: "Sofadi One", system-ui;
+  font-weight: 400;
+  font-style: normal;
+}
+
+
+.kablammo-<uniquifier> {
+  font-family: "Kablammo", system-ui;
+  font-optical-sizing: auto;
+  font-weight: 400;
+  font-style: normal;
+  font-variation-settings:
+    "MORF" 0;
+}
+
+.container{
+	font-family: "Sofadi One";
+	background-image: url("leaves.webp");
+}
+
+.dropdown{
+	font-family: "Sofadi One";
+	margin-left: 370px;
+	font-size: 16px;
+
+	
+}
+*/
+
+h2{
+	color: black;
+	
+}	
+
+p.h2{
+	padding: 15px;
+	padding-left: 20px;
+	width: 350px;
+	border: 5px dotted green;
+	
+	
+}
+
+#img{
+
+	margin-left: 300px;
+	
+	
+}
+
+h2.home{
+	
+	margin-left: 100px;
+	
+}
+
+.content_row{
+	
+	text-align: center;
+	
+}
+
+
+h3{
+	
+	color: black;
+	margin-left: 150px;
+	font-size: 20px;
+	padding-top: 10px;
+	
+
+}
+
+.dropbtn{
+	text-decoration: underline;
+	color: green;
+	font-family: "Sofadi One";
+	font-size: 18px;
+	font: bold;
+}
+*/
+
+#img_div{
+	
+	
+	align-content: center;
+	text-align: center;
+	border-radius:
+	
+}
+
+.img{
+
+	max-width: 100%;
+	height: auto;
+	
+}
+
+.column{
+	
+	flex: 30%;
+	
+}
+
+.row{
+	
+	display: flex;
+	
+}
+
+#content_row{
+	
+	border: 2px solid;
+	border-color: black;
+	border-radius: 5px;
+	padding: 5px;
+	
+}
+
+
+
+.footer{
+	
+	text-align: center;
+	padding: 8px;
+	border: 2px solid green;
+	border-radius: 10px;
+	background: green;
+	color: white;
+	
+}
+
+h4{
+	
+	text-align: center;
+	font-family: "Sofadi One";
+	font: bold;
+	font-size: 30px;
+	color: green;
+	
+}
+
+a.contacts{
+	
+	color: white;
+	
+}
+
+#topics_row{
+	
+	border: 2px solid;
+	border-color: black;
+	border-radius: 5px;
+	padding: 5px;
+	display: flex;
+	
+}
+
+
+
+h5{
+	
+	text-align: center;
+	font-size: 20px;
+	color: green;
+	text-decoration: underline;
+
+}
+
+.row_header{
+	
+	text-decoration: underline;
+	padding: 5px;
+	border: 3px dotted green;
+	border-radius: 5px;
+
+	
+}
+
+.column_container{
+	
+	flex: 30%;
+	
+	
+}
+
+#row_img{
+	
+	margin: 0;
+	padding: 5px;
+	height: 250px;
+
+	
+}
+
+.row-block{
+	
+	border: 3px solid black;
+	
+}
+
+p.h5{
+	
+	margin-right: 55px;
+	padding: 5px;
+	
+	
+}
+
+h6{
+	
+	font-size: 30px;
+	align-content: left;
+	color: green;
+	margin: 5px;
+	text-decoration: underline;
+	
+}
+
+
+form{
+	
+	padding: 3px;
+	
+}
+
+li.nav-item{
+	
+	list-style-type: none;
+	padding: 0;
+	margin: 0;
+	color: green;
+	
+	
+}
+*/
+
+
+/*homepage.html*/
+
+
+
+nav{
+  list-style-type: none;
+  margin: 0;
+  padding: 0;
+  overflow: hidden;
+  background-color: white;
+}
+
+nav li {
+  float: left;
+}
+
+nav li a {
+  display: block;
+  color: white;
+  text-align: center;
+  padding: 14px 16px;
+  text-decoration: none;
+}
+
+nav li a:hover:not(.active) {
+  background-color: #111111;
+}
+
+nav li a.active {
+  background-color: #04AA6D;
+}
+nav.nav-item li a:hover:not(.active) {
+  background-color: #555;
+  color: white;
+}
+
+.navbar{
+	top: 0%;
+	left: 30%;
+	
+}
+
+
+
+h1{
+	
+	color: green;
+	font-style: bold;
+	margin-left: 100px;
+
+}
+
+.hp{
+	
+	font-family: "Sofadi One";
+	background-image: url("webb.png");
+	
+}
+
+h2.hp{
+	
+	text-align: left;
+	color: black
+	
+	
+}
+
+ul.hp{
+	
+	border: 5px dotted green;
+	padding-right: 6px;
+
+
+}
