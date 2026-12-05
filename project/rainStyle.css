@@ -1,3 +1,5 @@
+/* rainStyle.css */
+/* Scott Coyle*/
 ul {
   list-style-type: none;
   margin: 0;
@@ -33,6 +35,7 @@ ul.nav-item li a:hover:not(.active) {
 .navbar{
 	top: 0%;
 	left: 30%;
+	background-color:black;
 	
 }
 
@@ -117,11 +120,11 @@ img {vertical-align: middle;}
 /* Fading animation */
 .fade {
   animation-name: fade;
-  animation-duration: 999s;
+  animation-duration: 99999s;
 }
 
 @keyframes fade {
-  from {opacity: .4} 
+  from {opacity: .9} 
   to {opacity: 1}
 }
 
@@ -171,5 +174,9 @@ img {vertical-align: middle;}
 	display: flex;
 	gap: 20px;
 	padding: 10px;
+}
+.rainContainer{
+	background-color: black;
+	color: white;
 }
 
